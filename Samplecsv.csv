@@ -1,0 +1,12 @@
+
+customer_id,customer_name,city,product,amount,order_date
+101,Rahul,Hyderabad,Laptop,55000,2026-01-10
+102,Priya,Chennai,Mobile,18000,2026-01-12
+103,Amit,Bangalore,Tablet,25000,2026-01-15
+104,Neha,Mumbai,Headphones,3000,2026-01-18
+105,Arjun,Delhi,Keyboard,1500,2026-01-20
+106,Sneha,Pune,Monitor,12000,2026-01-22
+107,Kiran,Vijayawada,Mouse,800,2026-01-25
+108,Ananya,Kolkata,Laptop,62000,2026-01-28
+109,Vikram,Hyderabad,Mobile,22000,2026-02-01
+110,Divya,Chennai,Monitor,15000,2026-02-05
